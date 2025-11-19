@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 160">
+  <defs>
+    <style>
+      .header { fill: #059669; }
+      .header-text { fill: white; font-family: system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 600; }
+      .row-even { fill: #ecfdf5; }
+      .row-odd { fill: white; }
+      .cell-text { fill: #334155; font-family: system-ui, -apple-system, sans-serif; font-size: 11px; }
+      .cell-code { fill: #047857; font-family: monospace; font-size: 11px; font-weight: 600; }
+      .border { stroke: #a7f3d0; stroke-width: 1; fill: none; }
+    </style>
+  </defs>
+
+  <!-- Table border -->
+  <rect x="0" y="0" width="500" height="160" rx="8" class="border" fill="white"/>
+
+  <!-- Header -->
+  <rect x="1" y="1" width="498" height="36" rx="8" class="header"/>
+  <rect x="1" y="20" width="498" height="17" class="header"/>
+
+  <!-- Header text -->
+  <text x="20" y="24" class="header-text">Package</text>
+  <text x="150" y="24" class="header-text">Fungsi</text>
+
+  <!-- Rows -->
+  <rect x="1" y="37" width="498" height="40" class="row-odd"/>
+  <rect x="1" y="77" width="498" height="40" class="row-even"/>
+  <rect x="1" y="117" width="498" height="40" class="row-odd"/>
+
+  <!-- Row 1 -->
+  <text x="20" y="62" class="cell-code">pdfplumber</text>
+  <text x="150" y="62" class="cell-text">Ekstraksi teks dari PDF</text>
+
+  <!-- Row 2 -->
+  <text x="20" y="102" class="cell-code">pandas</text>
+  <text x="150" y="102" class="cell-text">Manipulasi dan pengolahan data</text>
+
+  <!-- Row 3 -->
+  <text x="20" y="142" class="cell-code">pywin32</text>
+  <text x="150" y="142" class="cell-text">Automasi Microsoft Excel</text>
+
+  <!-- Column divider -->
+  <line x1="135" y1="1" x2="135" y2="157" stroke="#a7f3d0" stroke-width="1"/>
+</svg>

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420">
+  <defs>
+    <style>
+      .header { fill: #2563eb; }
+      .header-text { fill: white; font-family: system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 600; }
+      .row-even { fill: #f8fafc; }
+      .row-odd { fill: white; }
+      .cell-text { fill: #334155; font-family: system-ui, -apple-system, sans-serif; font-size: 11px; }
+      .cell-code { fill: #7c3aed; font-family: monospace; font-size: 11px; }
+      .border { stroke: #e2e8f0; stroke-width: 1; fill: none; }
+    </style>
+  </defs>
+
+  <!-- Table border -->
+  <rect x="0" y="0" width="800" height="420" rx="8" class="border" fill="white"/>
+
+  <!-- Header -->
+  <rect x="1" y="1" width="798" height="36" rx="8" class="header"/>
+  <rect x="1" y="20" width="798" height="17" class="header"/>
+
+  <!-- Header text -->
+  <text x="30" y="24" class="header-text">No</text>
+  <text x="70" y="24" class="header-text">Kolom</text>
+  <text x="250" y="24" class="header-text">Sumber</text>
+  <text x="330" y="24" class="header-text">Keterangan</text>
+
+  <!-- Rows -->
+  <rect x="1" y="37" width="798" height="35" class="row-odd"/>
+  <rect x="1" y="72" width="798" height="35" class="row-even"/>
+  <rect x="1" y="107" width="798" height="35" class="row-odd"/>
+  <rect x="1" y="142" width="798" height="35" class="row-even"/>
+  <rect x="1" y="177" width="798" height="35" class="row-odd"/>
+  <rect x="1" y="212" width="798" height="35" class="row-even"/>
+  <rect x="1" y="247" width="798" height="35" class="row-odd"/>
+  <rect x="1" y="282" width="798" height="35" class="row-even"/>
+  <rect x="1" y="317" width="798" height="35" class="row-odd"/>
+  <rect x="1" y="352" width="798" height="35" class="row-even"/>
+
+  <!-- Row 1 -->
+  <text x="30" y="60" class="cell-text">1</text>
+  <text x="70" y="60" class="cell-text">Nama Pemotong</text>
+  <text x="250" y="60" class="cell-code">C.3</text>
+  <text x="330" y="60" class="cell-text">Nama pemotong/pemungut pajak</text>
+
+  <!-- Row 2 -->
+  <text x="30" y="95" class="cell-text">2</text>
+  <text x="70" y="95" class="cell-text">NPWP</text>
+  <text x="250" y="95" class="cell-code">C.1</text>
+  <text x="330" y="95" class="cell-text">Nomor Pokok Wajib Pajak (16 digit)</text>
+
+  <!-- Row 3 -->
+  <text x="30" y="130" class="cell-text">3</text>
+  <text x="70" y="130" class="cell-text">Jenis PPH</text>
+  <text x="250" y="130" class="cell-code">B.2</text>
+  <text x="330" y="130" class="cell-text">Pasal PPH</text>
+
+  <!-- Row 4 -->
+  <text x="30" y="165" class="cell-text">4</text>
+  <text x="70" y="165" class="cell-text">Kode Objek Pajak</text>
+  <text x="250" y="165" class="cell-code">B.3</text>
+  <text x="330" y="165" class="cell-text">Format: XX-XXX-XX</text>
+
+  <!-- Row 5 -->
+  <text x="30" y="200" class="cell-text">5</text>
+  <text x="70" y="200" class="cell-text">Jenis Penghasilan</text>
+  <text x="250" y="200" class="cell-code">-</text>
+  <text x="330" y="200" class="cell-text">Default: 6</text>
+
+  <!-- Row 6 -->
+  <text x="30" y="235" class="cell-text">6</text>
+  <text x="70" y="235" class="cell-text">Objek Potput</text>
+  <text x="250" y="235" class="cell-code">B.5</text>
+  <text x="330" y="235" class="cell-text">Dasar Pengenaan Pajak (Rupiah)</text>
+
+  <!-- Row 7 -->
+  <text x="30" y="270" class="cell-text">7</text>
+  <text x="70" y="270" class="cell-text">PPH Potput</text>
+  <text x="250" y="270" class="cell-code">B.7</text>
+  <text x="330" y="270" class="cell-text">Jumlah PPH yang dipotong</text>
+
+  <!-- Row 8 -->
+  <text x="30" y="305" class="cell-text">8</text>
+  <text x="70" y="305" class="cell-text">No Bukti</text>
+  <text x="250" y="305" class="cell-code">Header</text>
+  <text x="330" y="305" class="cell-text">Nomor bukti potong</text>
+
+  <!-- Row 9 -->
+  <text x="30" y="340" class="cell-text">9</text>
+  <text x="70" y="340" class="cell-text">Tanggal Bukti</text>
+  <text x="250" y="340" class="cell-code">C.4</text>
+  <text x="330" y="340" class="cell-text">Tanggal bukti potong</text>
+
+  <!-- Row 10 -->
+  <text x="30" y="375" class="cell-text">10</text>
+  <text x="70" y="375" class="cell-text">Status</text>
+  <text x="250" y="375" class="cell-code">Header</text>
+  <text x="330" y="375" class="cell-text">NORMAL / DIBATALKAN</text>
+
+  <!-- Column dividers -->
+  <line x1="55" y1="1" x2="55" y2="387" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="230" y1="1" x2="230" y2="387" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="310" y1="1" x2="310" y2="387" stroke="#e2e8f0" stroke-width="1"/>
+</svg>
